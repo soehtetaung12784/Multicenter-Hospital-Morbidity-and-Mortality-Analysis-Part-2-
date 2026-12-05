@@ -122,16 +122,22 @@ A reproducible Python epidemiological pipeline analyzing **in-hospital mortality
 ## Publication Figures
 
 ### Hospital Mortality Rates & Multivariable Predictors
-![Hospital Mortality Rates](figures/Figure_4_Hospital_Mortality_Rates.png)
-![Adjusted Mortality Predictors](figures/Figure_8_Adjusted_Mortality_Predictors.png)
+![Hospital Mortality Rates] <img width="3900" height="2040" alt="Figure_4_Hospital_Mortality_Rates" src="https://github.com/user-attachments/assets/8425c1bf-f86b-4a15-929e-91e6e9208674" />
+
+
 
 ### Clinical Lethality (CFR) & Economic Burden
-![Case-Fatality Rate and Cost Burden](figures/Figure_7_Case_Fatality_and_Cost_Burden.png)
+![Case-Fatality Rate and Cost Burden] <img width="5400" height="2340" alt="Figure_7_Case_Fatality_and_Cost_Burden" src="https://github.com/user-attachments/assets/c867f1c4-acf2-44b3-a260-f916b144063f" />
+
 
 ### WHO ICD-10 Morbidity, Monthly Trends & Leading Causes of Death
-![WHO ICD-10 Chapters](figures/Figure_1_WHO_ICD10_Chapters.png)
-![Monthly Admissions and Deaths](figures/Figure_5_Monthly_Admissions_and_Deaths.png)
-![Leading Causes of Death](figures/Figure_6_Leading_Causes_of_Death.png)
+![WHO ICD-10 Chapters]
+<img width="4800" height="4500" alt="Figure_1_WHO_ICD10_Chapters" src="https://github.com/user-attachments/assets/7a1837d5-ee81-4e62-b58f-2a2cac37ab78" />
+
+![Monthly Admissions and Deaths]<img width="4800" height="4500" alt="Figure_2_WHO_ICD10_Groups" src="https://github.com/user-attachments/assets/fd5f51bd-3173-4095-90d0-5e00b89e0a51" />
+
+![Leading Causes of Death]<img width="4800" height="4500" alt="Figure_6_Leading_Causes_of_Death" src="https://github.com/user-attachments/assets/0a945b4f-ed47-4932-96ed-549880f3366c" />
+
 
 ---
 
